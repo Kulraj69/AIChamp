@@ -83,7 +83,7 @@
     },
     "vt-kmax1": {
       "notebook": "notebooks/ishankarnick-vt-kmax1.ipynb",
-      "slug": "enveda-casmi26-vt-kmax1-v2",
+      "slug": "enveda-casmi26-vt-kmax1-v2-kulraj",
       "title": "Enveda CASMI26 VT KMAX1 V2 kulraj",
       "gpu": true,
       "machine_shape": "NvidiaTeslaT4",
@@ -116,7 +116,7 @@
     },
     "vt-kmax1-nofill": {
       "notebook": "notebooks/ishankarnick-vt-kmax1-nofill.ipynb",
-      "slug": "enveda-casmi26-vt-kmax1-nofill-v2",
+      "slug": "enveda-casmi26-vt-kmax1-nofill-v2-kulraj",
       "title": "Enveda CASMI26 VT KMAX1 NOFILL V2 kulraj",
       "gpu": true,
       "machine_shape": "NvidiaTeslaT4",
