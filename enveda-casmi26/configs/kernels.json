@@ -525,8 +525,8 @@
     },
     "koushikrudra-lb-0511-casmi-v80": {
       "notebook": "notebooks/koushikrudra-lb-0511-casmi-v80.ipynb",
-      "slug": "enveda-casmi26-koushikrudra-lb-0511-casmi-v80-kulraj",
-      "title": "Enveda CASMI26 KOUSHIKRUDRA LB 0511 CASMI V80 kulraj",
+      "slug": "enveda-casmi26-koushikrudra-v80-kulraj",
+      "title": "Enveda CASMI26 KOUSHIKRUDRA V80 kulraj",
       "gpu": true,
       "machine_shape": "NvidiaTeslaT4",
       "private": true,

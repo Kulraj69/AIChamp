@@ -6,6 +6,8 @@ import argparse
 import json
 from pathlib import Path
 
+import requests
+
 from kagglesdk import KaggleClient
 from kagglesdk.kernels.types.kernels_api_service import ApiSaveKernelRequest, KernelExecutionType
 
@@ -53,7 +55,11 @@ def main() -> None:
     req.kernel_data_sources = cfg.get("kernel_sources", [])
     req.category_ids = cfg.get("categories", [])
 
-    resp = KaggleClient().kernels.kernels_api_client.save_kernel(req)
+    try:
+        resp = KaggleClient().kernels.kernels_api_client.save_kernel(req)
+    except requests.exceptions.HTTPError as e:
+        print(e.response.text[:4000])
+        raise SystemExit(1)
     print(json.dumps(resp.to_dict(), indent=2))
 
 
