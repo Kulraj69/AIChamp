@@ -787,6 +787,35 @@
         "popwenman/casmi26-scorer-train-v80"
       ],
       "source_notebook": "https://www.kaggle.com/code/lgrape/casmi26-integrated-cpu-v1"
+    },
+    "uninhibitedscholar-wang-v29-image-test": {
+      "notebook": "notebooks/uninhibitedscholar-wang-v29-image-test.ipynb",
+      "slug": "enveda-casmi26-wang-v29-0419",
+      "title": "Enveda CASMI26 WANG V29 0419",
+      "gpu": false,
+      "private": true,
+      "timeout_seconds": 32400,
+      "categories": [
+        "chemistry"
+      ],
+      "datasets": [
+        "prvsiyan/casmi26-ranker-features",
+        "prvsiyan/casmi26-fp-models-v2",
+        "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+        "megayak/casmi26-simulated-ranker-rows",
+        "ahmedberatozer/casmi26-fpnet-full1",
+        "ahmedberatozer/casmi26-glacier",
+        "ahmedberatozer/casmi26-iceberg",
+        "ahmedberatozer/casmi26-pubchem-tier",
+        "ahmedberatozer/casmi26-v2-pool",
+        "ahmedberatozer/casmi26-v3-models",
+        "ahmedberatozer/casmi26-v4b-models",
+        "prvsiyan/chebi-lipidmaps-casmi26",
+        "prvsiyan/coconut-casmi26-candidates",
+        "metric/rdkit-2026-3-3-wheel"
+      ],
+      "kernel_sources": [],
+      "source_notebook": "https://www.kaggle.com/code/uninhibitedscholar/enveda-wang-v29-v1-image-test-20261003"
     }
   }
 }
