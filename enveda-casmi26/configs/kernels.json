@@ -817,51 +817,6 @@
       "kernel_sources": [],
       "source_notebook": "https://www.kaggle.com/code/uninhibitedscholar/enveda-wang-v29-v1-image-test-20261003"
     },
-    "uninhibitedscholar-e-haideptry-v32-cpu": {
-      "notebook": "notebooks/uninhibitedscholar-e-haideptry-v32-cpu.ipynb",
-      "slug": "enveda-casmi26-ehaidep-v32-cpu",
-      "title": "Enveda CASMI26 EHAIDEP V32 CPU",
-      "gpu": false,
-      "private": true,
-      "timeout_seconds": 32400,
-      "categories": [
-        "chemistry"
-      ],
-      "datasets": [
-        "haideptry/casmi26-v33-champion-artifacts",
-        "prvsiyan/casmi26-ranker-features",
-        "prvsiyan/casmi26-fp-models-v2",
-        "aidensong123/casmi26-offline-rdkit-2026033",
-        "megayak/casmi26-simulated-ranker-rows",
-        "prvsiyan/chebi-lipidmaps-casmi26",
-        "prvsiyan/coconut-casmi26-candidates",
-        "thedevastator/open-source-natural-product-annotations"
-      ],
-      "kernel_sources": [],
-      "source_notebook": "https://www.kaggle.com/code/uninhibitedscholar/e-haideptry-v32-cpu-replica"
-    },
-    "uninhibitedscholar-v32-two-ranker-cpu": {
-      "notebook": "notebooks/uninhibitedscholar-v32-two-ranker-cpu.ipynb",
-      "slug": "enveda-casmi26-v32-tworank-cpu",
-      "title": "Enveda CASMI26 V32 TWORANK CPU",
-      "gpu": false,
-      "private": true,
-      "timeout_seconds": 32400,
-      "categories": [
-        "chemistry"
-      ],
-      "datasets": [
-        "prvsiyan/casmi26-ranker-features",
-        "prvsiyan/casmi26-fp-models-v2",
-        "aidensong123/casmi26-offline-rdkit-2026033",
-        "megayak/casmi26-simulated-ranker-rows",
-        "prvsiyan/chebi-lipidmaps-casmi26",
-        "prvsiyan/coconut-casmi26-candidates",
-        "thedevastator/open-source-natural-product-annotations"
-      ],
-      "kernel_sources": [],
-      "source_notebook": "https://www.kaggle.com/code/uninhibitedscholar/casmi26-v32-two-ranker-postprocessor-cpu-v2"
-    },
     "ishank-lb0512-pse": {
       "notebook": "notebooks/ishank-lb0512-pse.ipynb",
       "slug": "enveda-casmi26-ishank-lb0512-pse",
@@ -929,6 +884,24 @@
       ],
       "source_notebook": "https://www.kaggle.com/code/jtheyogi/enveda-casmi26-sota-0512-extlib2-lotus",
       "machine_shape": "NvidiaTeslaT4"
+    },
+    "muhakabartay-cpu-only": {
+      "notebook": "notebooks/muhakabartay-cpu-only.ipynb",
+      "slug": "enveda-casmi26-muhakb-cpu",
+      "title": "Enveda CASMI26 MUHAKB CPU",
+      "gpu": false,
+      "private": true,
+      "timeout_seconds": 32400,
+      "categories": [
+        "chemistry"
+      ],
+      "datasets": [
+        "muhakabartay/casmi-public-code",
+        "muhakabartay/casmi-public-extra",
+        "muhakabartay/casmi-public-models"
+      ],
+      "kernel_sources": [],
+      "source_notebook": "https://www.kaggle.com/code/muhakabartay/casmi26-why-your-cv-lies-cpu-only-pipeline"
     }
   }
 }
