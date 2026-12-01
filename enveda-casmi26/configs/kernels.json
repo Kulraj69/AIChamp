@@ -686,6 +686,7 @@
         "ishankarnick/casmi26-vtlp",
         "ahmedberatozer/casmi26-glacier",
         "ahmedberatozer/casmi26-iceberg",
+        "ahmedberatozer/casmi26-v3-models",
         "sanpier/catalogue-experiment-saner",
         "metric/rdkit-2026-3-3-wheel"
       ],
@@ -722,6 +723,7 @@
         "ishankarnick/casmi26-vtlp",
         "ahmedberatozer/casmi26-glacier",
         "ahmedberatozer/casmi26-iceberg",
+        "ahmedberatozer/casmi26-v3-models",
         "sanpier/catalogue-experiment-saner",
         "metric/rdkit-2026-3-3-wheel"
       ],
