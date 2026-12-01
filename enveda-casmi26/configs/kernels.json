@@ -883,6 +883,7 @@
         "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
         "dmitriigluzdov/casmi26-pubchem-popularity-prior",
         "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+        "ahmedberatozer/casmi26-v3-models",
         "bgunshui/casmi26-scorer-v2-model",
         "ishankarnick/casmi-scorer-x1full",
         "ishankarnick/casmi26-vt0",
@@ -918,6 +919,7 @@
         "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
         "dmitriigluzdov/casmi26-pubchem-popularity-prior",
         "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+        "nakhun/casmi26-extlib2",
         "sanpier/catalogue-experiment-saner",
         "qwertykeypadapple/casmi26-lotus-candidates",
         "metric/rdkit-2026-3-3-wheel"
