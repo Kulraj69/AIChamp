@@ -979,7 +979,7 @@
     },
     "ozertuu524-dual-0526": {
       "notebook": "notebooks/ozertuu524-dual-0526.ipynb",
-      "slug": "enveda-casmi26-ozertuu524-dual-kulraj",
+      "slug": "enveda-casmi26-ozertuu524-dual",
       "title": "Enveda CASMI26 OZERTUU524 DUAL",
       "gpu": true,
       "machine_shape": "NvidiaTeslaT4",
