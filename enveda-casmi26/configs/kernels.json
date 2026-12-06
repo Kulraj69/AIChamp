@@ -976,6 +976,157 @@
       ],
       "kernel_sources": [],
       "source_notebook": "https://www.kaggle.com/code/muhakabartay/casmi26-why-your-cv-lies-cpu-only-pipeline"
+    },
+    "ozertuu524-dual-0526": {
+      "notebook": "notebooks/ozertuu524-dual-0526.ipynb",
+      "slug": "enveda-casmi26-ozertuu524-dual-kulraj",
+      "title": "Enveda CASMI26 OZERTUU524 DUAL",
+      "gpu": true,
+      "machine_shape": "NvidiaTeslaT4",
+      "private": true,
+      "timeout_seconds": 32400,
+      "categories": [
+        "gpu",
+        "chemistry"
+      ],
+      "datasets": [
+        "samartalwar/casmi-2026-spectral-library-massbankharmonized",
+        "sanpier/casmi-spectrum-model-v1",
+        "taeyangg4/casmi26-extlib-gnps-full",
+        "dmitriigluzdov/casmi26-fold-safe-fpnet",
+        "taeyangg4/casmi26-fr3to25-clean",
+        "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+        "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+        "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+        "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+        "jnliang/casmi26-scorer-v10-fwdfrag",
+        "jnliang/casmi26-scorer-v11-isomercross",
+        "bgunshui/casmi26-scorer-v2-model",
+        "jnliang/casmi26-scorer-v7-crossphys",
+        "jnliang/casmi26-scorer-v7-xinst",
+        "ishankarnick/casmi-scorer-x1full",
+        "ishankarnick/casmi26-vt0",
+        "ishankarnick/casmi26-vtlp",
+        "ishankarnick/casmi26-vtpid",
+        "ahmedberatozer/casmi26-glacier",
+        "ahmedberatozer/casmi26-iceberg",
+        "jnliang/casmi26-scorer-v9-fwdfrag",
+        "sanpier/catalogue-experiment-saner",
+        "metric/rdkit-2026-3-3-wheel"
+      ],
+      "kernel_sources": [
+        "popwenman/casmi26-scorer-train-v80"
+      ],
+      "source_notebook": "https://www.kaggle.com/code/ozertuu/0-524-casmi26-dual-neural-physical-isomer"
+    },
+    "yunlong-v111-0525": {
+      "notebook": "notebooks/yunlong-v111-0525.ipynb",
+      "slug": "enveda-casmi26-yunlong-v111-kulraj",
+      "title": "Enveda CASMI26 YUNLONG V111 0525",
+      "gpu": true,
+      "machine_shape": "NvidiaTeslaT4",
+      "private": true,
+      "timeout_seconds": 32400,
+      "categories": [
+        "gpu",
+        "chemistry"
+      ],
+      "datasets": [
+        "samartalwar/casmi-2026-spectral-library-massbankharmonized",
+        "sanpier/casmi-spectrum-model-v1",
+        "taeyangg4/casmi26-extlib-gnps-full",
+        "dmitriigluzdov/casmi26-fold-safe-fpnet",
+        "taeyangg4/casmi26-fr3to25-clean",
+        "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+        "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+        "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+        "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+        "bgunshui/casmi26-scorer-v2-model",
+        "ishankarnick/casmi-scorer-x1full",
+        "ishankarnick/casmi26-vt0",
+        "ishankarnick/casmi26-vtlp",
+        "ishankarnick/casmi26-vtpid",
+        "ahmedberatozer/casmi26-glacier",
+        "ahmedberatozer/casmi26-iceberg",
+        "sanpier/catalogue-experiment-saner",
+        "metric/rdkit-2026-3-3-wheel"
+      ],
+      "kernel_sources": [
+        "popwenman/casmi26-scorer-train-v80"
+      ],
+      "source_notebook": "https://www.kaggle.com/code/yunlong/casmi26-v111-v524-nb12"
+    },
+    "omer524-rerank-0524": {
+      "notebook": "notebooks/omer524-rerank-0524.ipynb",
+      "slug": "enveda-casmi26-omer524-rerank-kulraj",
+      "title": "Enveda CASMI26 OMER524 RERANK",
+      "gpu": true,
+      "machine_shape": "NvidiaTeslaT4",
+      "private": true,
+      "timeout_seconds": 32400,
+      "categories": [
+        "gpu",
+        "chemistry"
+      ],
+      "datasets": [
+        "samartalwar/casmi-2026-spectral-library-massbankharmonized",
+        "sanpier/casmi-spectrum-model-v1",
+        "taeyangg4/casmi26-extlib-gnps-full",
+        "dmitriigluzdov/casmi26-fold-safe-fpnet",
+        "taeyangg4/casmi26-fr3to25-clean",
+        "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+        "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+        "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+        "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+        "bgunshui/casmi26-scorer-v2-model",
+        "ishankarnick/casmi-scorer-x1full",
+        "ishankarnick/casmi26-vt0",
+        "ishankarnick/casmi26-vtlp",
+        "ishankarnick/casmi26-vtpid",
+        "ahmedberatozer/casmi26-glacier",
+        "ahmedberatozer/casmi26-iceberg",
+        "sanpier/catalogue-experiment-saner",
+        "metric/rdkit-2026-3-3-wheel"
+      ],
+      "kernel_sources": [
+        "popwenman/casmi26-scorer-train-v80"
+      ],
+      "source_notebook": "https://www.kaggle.com/code/omerfarukmerey/casmi26-lb-0-524-rerank-only-where-it-helps"
+    },
+    "xuchentao-strat-nobg-0524": {
+      "notebook": "notebooks/xuchentao-strat-nobg-0524.ipynb",
+      "slug": "enveda-casmi26-xuchentao-strat-nobg-kulraj",
+      "title": "Enveda CASMI26 XUCHENTAO STRAT NOBG",
+      "gpu": true,
+      "machine_shape": "NvidiaTeslaT4",
+      "private": true,
+      "timeout_seconds": 32400,
+      "categories": [
+        "gpu",
+        "chemistry"
+      ],
+      "datasets": [
+        "samartalwar/casmi-2026-spectral-library-massbankharmonized",
+        "sanpier/casmi-spectrum-model-v1",
+        "taeyangg4/casmi26-extlib-gnps-full",
+        "dmitriigluzdov/casmi26-fold-safe-fpnet",
+        "taeyangg4/casmi26-fr3to25-clean",
+        "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+        "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+        "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+        "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+        "ishankarnick/casmi-scorer-x1full",
+        "ishankarnick/casmi26-vt0",
+        "ishankarnick/casmi26-vtlp",
+        "ishankarnick/casmi26-vtpid",
+        "ahmedberatozer/casmi26-glacier",
+        "ahmedberatozer/casmi26-iceberg",
+        "metric/rdkit-2026-3-3-wheel"
+      ],
+      "kernel_sources": [
+        "popwenman/casmi26-scorer-train-v80"
+      ],
+      "source_notebook": "https://www.kaggle.com/code/xuchentao/casmi26-0524-strat-nobg"
     }
   }
 }
