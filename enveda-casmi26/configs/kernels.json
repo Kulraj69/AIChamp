@@ -1021,8 +1021,8 @@
     },
     "yunlong-v111-0525": {
       "notebook": "notebooks/yunlong-v111-0525.ipynb",
-      "slug": "enveda-casmi26-yunlong-v111-kulraj",
-      "title": "Enveda CASMI26 YUNLONG V111 0525",
+      "slug": "enveda-casmi26-yunlong-v111-0525-kulraj",
+      "title": "Enveda CASMI26 YUNLONG V111 0525 kulraj",
       "gpu": true,
       "machine_shape": "NvidiaTeslaT4",
       "private": true,
